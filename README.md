@@ -2,7 +2,7 @@
 
 **Associate Software Architect | AI & GenAI | Cloud & DevSecOps | Distributed Systems | FinTech & Telecom**
 
-Independent, non-proprietary engineering work spanning agentic AI, RAG, AI security/guardrails, and cloud platforms — building toward broader coverage of DevSecOps, QA automation, observability, FinTech, Telecom, cybersecurity, blockchain, full-stack, and IoT. Company work stays in my CV as professional experience; everything here is built independently, with original names, code, schemas, and architecture — no employer code, data, or confidential material.
+Engineering work spanning agentic AI, RAG, AI security/guardrails, and cloud platforms — building toward broader coverage of DevSecOps, QA automation, observability, FinTech, Telecom, cybersecurity, blockchain, full-stack, and IoT.
 
 ---
 
