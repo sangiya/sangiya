@@ -192,6 +192,20 @@ cybersecurity, Java/Spring microservices, Kafka, and data analytics.
 
 ## Research
 
+### Occlusion-robust face verification
+
+- **Paper:** Parameter-Efficient Periocular Fusion for Cross-Condition and Cross-Dataset Occlusion-Robust Face Verification
+  - **Venue:** Manuscript under review, IEEE Transactions on Biomedical Engineering
+  - **Task:** 1:1 face verification under neutral, masked, and sunglasses conditions
+  - **Method:** Frozen DINOv2 ViT-B/14 with LoRA on whole-face and periocular branches, compared against fixed fusion and a learned gate
+  - **Data:** ROF (training and in-domain evaluation), MFR2 and RMFRD (cross-dataset)
+  - **Scale:** 3 seeds x 5 configurations; 2.26M trainable parameters (1.29% of 175M)
+  - **Artifact:** [periocular-fusion-occlusion-robust-face-verification](https://github.com/sangiya/periocular-fusion-occlusion-robust-face-verification) — full source, frozen person-disjoint protocols, and all result files
+  - **Note:** Reproduction package stays private until the arXiv preprint is posted
+
+### MSc thesis
+
+
 - [disguise-spoofing-detection-thesis](https://github.com/sangiya/disguise-spoofing-detection-thesis) · Combined feature-based framework for disguise and spoofing detection in face recognition (MSc thesis)
   - **ORCID:** [0009-0005-3407-2154](https://orcid.org/0009-0005-3407-2154)
   - **Publication:** [arXiv:2608.08521](https://arxiv.org/abs/2608.08521)
