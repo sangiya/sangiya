@@ -194,14 +194,14 @@ cybersecurity, Java/Spring microservices, Kafka, and data analytics.
 
 ### Occlusion-robust face verification
 
-- **Paper:** Parameter-Efficient Periocular Fusion for Cross-Condition and Cross-Dataset Occlusion-Robust Face Verification
-  - **Venue:** Manuscript under review, IEEE Transactions on Biomedical Engineering
-  - **Task:** 1:1 face verification under neutral, masked, and sunglasses conditions
-  - **Method:** Frozen DINOv2 ViT-B/14 with LoRA on whole-face and periocular branches, compared against fixed fusion and a learned gate
-  - **Data:** ROF (training and in-domain evaluation), MFR2 and RMFRD (cross-dataset)
-  - **Scale:** 3 seeds x 5 configurations; 2.26M trainable parameters (1.29% of 175M)
-  - **Artifact:** [periocular-fusion-occlusion-robust-face-verification](https://github.com/sangiya/periocular-fusion-occlusion-robust-face-verification) — full source, frozen person-disjoint protocols, and all result files
-  - **Note:** Reproduction package stays private until the arXiv preprint is posted
+- **Paper:** Regional Complementarity and Learned Weighting for Occluded Face Verification
+- **Target journal:** IEEE Transactions on Biometrics, Behavior, and Identity Science
+- **Task:** 1:1 face verification under neutral, masked and sunglasses conditions
+- **Method:** Five DINOv2 ViT-B/14 configurations: a frozen whole-face encoder with learned projection, whole-face LoRA, periocular LoRA, fixed fusion and learned fusion
+- **Data:** ROF for training and in-domain evaluation; retained MFR2 pairs and exploratory RMFRD protocols for cross-dataset evaluation
+- **Scale:** 15 CPU training runs across 3 seeds and 5 configurations; up to 2.26M trainable parameters (1.29% of the largest instantiated model, excluding the training-only classifier)
+- **Artifact:** [periocular-fusion-occlusion-robust-face-verification](https://github.com/sangiya/periocular-fusion-occlusion-robust-face-verification) - public code, frozen protocols, manifests, archived scores, results and reproducibility checks
+- **Note:** Source face images, pretrained weights and trained checkpoint binaries are excluded
 
 ### MSc thesis
 
